@@ -83,7 +83,7 @@ image: /jiaojiaoye/assets/imgs/logo_oxford.jpg   # 分享卡片封面：放一�
         LinkedIn 入口已放到顶部链接行。 -->
 
 <p align="center">
-    <img width="30%" src="/jiaojiaoye/assets/agibot.jpg" alt="agibot" />
+    <img width="30%" src="/jiaojiaoye/assets/robots/agibot.jpg" alt="agibot" />
 <img width="30%" src="/jiaojiaoye/assets/robots/carry_box_highlight.gif" alt="Robot carrying a box" />
 </p>
 
