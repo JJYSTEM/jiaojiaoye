@@ -19,9 +19,7 @@ image: /jiaojiaoye/assets/imgs/logo_oxford.jpg   # 分享卡片封面：放一�
                 <a href="https://www.cs.ox.ac.uk/people/jiaojiao.ye/">[Oxford]</a> |
                 <a href="https://argmax.ai/team/jiaojiao-ye/">[argmax.ai]</a> |
                 <a href="https://scholar.google.com/citations?user=TODO">[Scholar]</a> |
-                <a href="https://github.com/TODO">[GitHub]</a> |
                 <a href="https://www.linkedin.com/in/TODO">[LinkedIn]</a> |
-                <a href="/jiaojiaoye/assets/cv.pdf">[CV]</a> |
                 <a href="/jiaojiaoye/assets/imgs/wechat.jpg">[Wechat]</a>
             </p>
         </td>
@@ -59,7 +57,7 @@ image: /jiaojiaoye/assets/imgs/logo_oxford.jpg   # 分享卡片封面：放一�
 
 <!-- 招生段保留原文。若想更克制：删掉 "Don't hesitate! 👏" 即可。
      邮件主题格式 "Intern/Collaboration + Name" 很好，请保留。 -->
-<p><span> We are looking for <span style="color: red;">Intern</span> with interest on World Model, VLA, Whole-Body Control with Force. Also, I love collaborating with others on <span style="color: red;">research</span>! Feel free to contact me <strong>(jiaojiao.ye@cs.ox.ac.uk with topic "Intern/Collaboration + Name" )</strong> if you're interested in research collaboration, Don't hesitate! 👏 </span></p>
+<p><span> We are looking for <span style="color: red;">Intern</span> with interest on World Model, VLA, Whole-Body Control with Force. Also, I love collaborating with others on <span style="color: red;">research</span>! Feel free to contact me <strong>(jiaojiao.ye@cs.ox.ac.uk with topic "Intern/Collaboration + Name" )</strong> Don't hesitate! 👏 </span></p>
 
 <h2 id="-news">🆕 News</h2>
 
@@ -73,8 +71,8 @@ image: /jiaojiaoye/assets/imgs/logo_oxford.jpg   # 分享卡片封面：放一�
   <li><span style="color: #999;">[2024]</span> Awarded the <strong>ELISA Mobility Grant</strong>!</li>
   <li><span style="color: #999;">[2022]</span> Patent Grante!</li>
   <li><span style="color: #999;">[2020]</span> Paper accepted at <strong>IEEE Robotics and Automation Letters (RA-L)</strong>!</li>
-  <li><span style="color: #999;">[2019]</span> Received the <strong>1st-Class Scholarship for International Students</strong>!</li>
-  <li><span style="color: #999;">[2018]</span> Started as an intern at <strong>Bosch AI + Mercedes-Benz</strong>!</li>
+  <li><span style="color: #999;">[2020]</span> Received the <strong>1st-Class Scholarship for International Students</strong>!</li>
+  <!-- <li><span style="color: #999;">[2018]</span> Started as an intern at <strong>Bosch AI + Mercedes-Benz</strong>!</li> -->
 </ul>
 
 <!-- 说明：
@@ -85,6 +83,7 @@ image: /jiaojiaoye/assets/imgs/logo_oxford.jpg   # 分享卡片封面：放一�
         LinkedIn 入口已放到顶部链接行。 -->
 
 <p align="center">
+    <img width="30%" src="/jiaojiaoye/assets/agibot.jpg" alt="agibot" />
 <img width="30%" src="/jiaojiaoye/assets/robots/carry_box_highlight.gif" alt="Robot carrying a box" />
 </p>
 
@@ -117,14 +116,14 @@ image: /jiaojiaoye/assets/imgs/logo_oxford.jpg   # 分享卡片封面：放一�
       <td><b>PQD: Post-Training Quantization for Efficient Diffusion Models</b><br>
           Jiaojiao Ye, Zhen Wang, Linnan Jiang<br>
           <em>WACV 2025</em></td>
-      <td> <a href="https://ieeexplore.ieee.org/abstract/document/11460564/">[paper] [code]</td></a> 
+      <td> <a href="https://ieeexplore.ieee.org/abstract/document/11460564/">[paper] [code]</a> </td>
     </tr>
-    <tr>
+    <!-- <tr>
       <td>20</td>
       <td><b>Conditional VAE for Human-Robot Interaction</b><br>
           <b>Jiaojiao Ye, Sami Haddadin</b><br></td>
       <td><a href="/jiaojiaoye/publication/cvae4hri_final/">[project] [pdf] [code]</a></td>
-    </tr>
+    </tr> -->
   </tbody>
 </table>
 
@@ -175,14 +174,3 @@ image: /jiaojiaoye/assets/imgs/logo_oxford.jpg   # 分享卡片封面：放一�
 </ul>
 
 <p><a href="https://clustrmaps.com/site/1br1t" title="Visit tracker"><img src="//www.clustrmaps.com/map_v2.png?d=97nUU-FjSo3XTeI1STkdpKlUaW4UMyu7RVO1xutT1PA&amp;cl=ffffff" alt="Visitor map" /></a></p>
-
-<!-- 本版已顺手删掉的：
-     1) body 里重复出现的第二个 <title>👩💼Jiaojiao Ye</title>（非法 HTML，且 emoji 会进标签页）
-     2) 被注释掉的 [[GitHub]]/[[Linkedin]] markdown 行（已用顶部真实链接行替代）
-     3) 被注释掉的旧 footer（里面有第三个错误邮箱 jiaojiaoye@tum.de）
-
-     P1 未做（需要改 _config.yml / 其他文件，另行处理）：
-     - GA 还是 UA-138892479-1，Universal Analytics 已于 2023-07 停止收集数据 → 换 GA4
-     - MathJax 走 cdn.mathjax.org（已废弃入口，会多一跳）→ 换 cdnjs
-     - _config.yml 的 title 仍带 emoji 👩💼，description 仍是 "Web"
--->
