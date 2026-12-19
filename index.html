@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jiaojiao Ye · Embodied AI &amp; Efficient Generative Models | Oxford</title>
+<meta name="description" content="Jiaojiao Ye, Oxford DPhil student researching synthetic supervision, 4D motion and diffusion quantization for embodied AI.">
+<link rel="canonical" href="https://jjystem.github.io/jiaojiaoye/">
+<style>
+*{box-sizing:border-box}body{margin:auto;max-width:1060px;padding:0 5%;background:#fafaf6;color:#152f33;font:17px/1.6 system-ui,sans-serif;overflow-wrap:anywhere}
+nav,footer,.links{display:flex;align-items:center;gap:10px 24px;flex-wrap:wrap}nav,footer{padding:22px 0;font-size:15px}nav b{margin-right:auto}
+a{color:#006a60;text-underline-offset:4px}a:hover{color:#a33d18}a:focus-visible{outline:3px solid #c67727}
+header,section,footer{border-top:1px solid #bdccc7}header,article,.demo{display:grid;grid-template-columns:1fr 2.5fr;gap:5%}
+header{grid-template-columns:3fr 1fr;align-items:center;padding:54px 0}
+img{width:100%;border-radius:10px}header img{max-height:300px;object-fit:cover;object-position:center 30%}
+h1,h2{font:normal clamp(48px,7vw,84px)/1.08 Georgia,serif;letter-spacing:-.04em;margin:12px 0}h2{font-size:38px}h3{font-size:22px;line-height:1.3;margin:0}
+small{display:block;font:600 13px/1.65 monospace;letter-spacing:.06em;text-transform:uppercase;color:#006a60}
+section{padding:28px 0}article{border-top:1px solid #dae1db;padding:24px 0}p{margin:10px 0 16px}.intro{font:24px/1.4 Georgia,serif}.note{color:#485e60;font-size:15px}
+aside{background:#e3f1eb;padding:14px 18px;border-left:3px solid #007467;margin-bottom:14px}summary{cursor:pointer;color:#006a60}details img{display:block;max-width:480px;margin-top:14px}
+.rollout{margin:22px 0 26px;padding-bottom:22px;border-bottom:1px solid #dae1db}
+.rollout h3{margin:4px 0 8px}.rollout p{margin:0}
+.rollout figure{width:100%;min-width:0;margin:0}
+.rollout video{display:block;width:100%;height:auto;border-radius:10px;background:#152f33}
+.rollout figcaption{margin-top:8px}
+.logos{display:flex;align-items:center;justify-content:space-between;gap:20px clamp(14px,3vw,38px);padding:22px 0;border-top:1px solid #dae1db}
+.logos a{display:grid;place-items:center;min-width:0;min-height:48px}
+.logos img{display:block;border-radius:0;width:auto;max-width:100%;height:auto}
+.logos .oxford{width:62px;border:1px solid white}
+.logos .zhejiang{width:148px;filter:brightness(0) saturate(100%) invert(19%) sepia(76%) saturate(1640%) hue-rotate(184deg) brightness(88%)}
+.logos .agibot{width:115px}
+.logos .franka{width:164px}
+.logos .bosch{width:112px;mix-blend-mode:multiply}
+.logos .mercedes{width:47px;filter:brightness(0)}
+@media(max-width:800px){.logos{display:grid;grid-template-columns:repeat(3,1fr);gap:18px 6%}}
+@media(max-width:480px){.logos{grid-template-columns:repeat(2,1fr);gap:14px 8%}.logos .oxford{width:54px}.logos .mercedes{width:41px}}
+@media(max-width:680px){header,article,.demo{display:flex;flex-direction:column;gap:14px;align-items:start}header{padding:26px 0}header img{order:-1;width:106px}nav b{width:100%}.demo>img{width:55%}h2{font-size:32px}}
+</style>
+</head>
+<body>
+<nav aria-label="Main"><b>Jiaojiao Ye</b><a href="#work">Research</a><a href="#robots">Robotics</a><a href="#about">Background</a><a href="#contact">Contact</a></nav>
+<header>
+<div><small>University of Oxford · Computer Science</small>
+<h1>Jiaojiao Ye</h1>
+<p class="intro">I study how robots can learn from visual data and act in a changing world.</p>
+<p>As a researcher, I work on three problems in end-to-end robot learning. How can we generate labeled visual data, recover motion from video and run generative models under compute constraints?</p>
+<div class="links"><a href="mailto:jiaojiao.ye@cs.ox.ac.uk">jiaojiao.ye@cs.ox.ac.uk</a><a href="https://www.cs.ox.ac.uk/people/jiaojiao.ye/">Oxford profile ↗</a></div></div>
+<img src="https://jjystem.github.io/jiaojiaoye/assets/imgs/profil2.jpg" alt="Jiaojiao Ye">
+</header>
+<div class="logos" role="group" aria-label="Universities and companies">
+<a href="https://www.ox.ac.uk/"><img class="oxford" src="assets/logos/oxford.svg" alt="University of Oxford"></a>
+<a href="https://www.zju.edu.cn/english/"><img class="zhejiang" src="assets/logos/zhejiang.png" alt="Zhejiang University"></a>
+<a href="https://www.agibot.com/"><img class="agibot" src="assets/logos/agibot.png" alt="AGIBOT"></a>
+<a href="https://franka.de/"><img class="franka" src="assets/logos/franka.svg" alt="Franka Robotics"></a>
+<a href="https://www.bosch.com/"><img class="bosch" src="assets/logos/bosch.webp" alt="Bosch"></a>
+<a href="https://www.mercedes-benz.com/"><img class="mercedes" src="assets/logos/mercedes-benz.svg" alt="Mercedes-Benz"></a>
+</div>
+<main>
+<section id="work">
+<h2>Selected research</h2>
+<p class="note">Three studies on visual supervision, scene dynamics and inference efficiency.</p>
+<article><div><small>01 / Training data</small>ICASSP 2026</div>
+<div><h3>DA-VLM · Automated pixel labeling</h3>
+<p>Collecting segmentation masks by hand limits the variety of scenes available for training. We combine ControlNet with vision-language models to vary scene appearance, produce pixel labels and filter generated examples. The pipeline requires no additional model training.</p>
+<a href="https://ieeexplore.ieee.org/document/11460564/">Read DA-VLM on IEEE Xplore ↗</a></div></article>
+<article><div><small>02 / Dynamics</small>IJCV 2026</div>
+<div><h3>MotionStruct4D · From one video to a moving 3D scene</h3>
+<p>How can a model separate the motion of an object from changes in its shape? We group 3D Gaussians into parts that move together, then combine rigid motion with local deformations. This lets us recover motion structure without explicit 3D supervision.</p>
+<a href="https://link.springer.com/article/10.1007/s11263-026-02992-z">Read MotionStruct4D in IJCV ↗</a></div></article>
+<article><div><small>03 / Inference</small>WACV 2025</div>
+<div><h3>PQD · Quantizing diffusion models</h3>
+<p>Activation distributions change as a diffusion model denoises an image. We calibrate across timesteps to reduce precision without retraining the model.</p>
+<aside><b>75% smaller model at W8A8</b><br>On ImageNet 64 × 64 with 250 DDIM steps, FID changed from 21.63 at full precision to 22.29 at 8-bit precision. Lower FID is better.</aside>
+<a href="https://openaccess.thecvf.com/content/WACV2025W/ImageQuality/papers/Ye_PQD_Post-training_Quantization_for_Efficient_Diffusion_Models_WACVW_2025_paper.pdf">See PQD results · Table 1 (PDF) ↗</a></div></article>
+</section>
+<section id="robots"><h2>Robotics</h2>
+<p class="note">Each RoboCasa demo shows three synchronized views. The center view comes from the wrist camera.</p>
+<div class="demo rollout" id="open-drawer">
+<div><small>RoboCasa365</small>
+<h3>Open drawer</h3>
+<p>The simulated robot grasps the handle and pulls the left drawer open.</p></div>
+<figure>
+<video controls playsinline preload="metadata" width="768" height="256" aria-label="Open drawer in RoboCasa365, shown from the left, wrist and right cameras">
+<source src="assets/robots/OpenDrawer-pretrain-seed0.mp4" type="video/mp4">
+<a href="assets/robots/OpenDrawer-pretrain-seed0.mp4">Watch the Open drawer demo (MP4)</a>
+</video>
+<figcaption class="note">The drawer moved 32.4 cm in 10.65 seconds of simulated time.</figcaption>
+</figure>
+</div>
+<div class="demo rollout" id="turn-on-sink-faucet">
+<div><small>RoboCasa365</small>
+<h3>Turn on sink faucet</h3>
+<p>The simulated robot reaches over the sink and moves the faucet handle to turn on the water.</p></div>
+<figure>
+<video controls playsinline preload="metadata" width="768" height="256" aria-label="Turn on the sink faucet in RoboCasa365, shown from the left, wrist and right cameras">
+<source src="assets/robots/TurnOnSinkFaucet-pretrain-seed0.mp4" type="video/mp4">
+<a href="assets/robots/TurnOnSinkFaucet-pretrain-seed0.mp4">Watch the faucet demo (MP4)</a>
+</video>
+<figcaption class="note">The water turned on after 15.8 seconds of simulated time.</figcaption>
+</figure>
+</div>
+<div class="demo"><img loading="lazy" src="https://jjystem.github.io/jiaojiaoye/assets/robots/agibot.jpg" alt="Team robotics platform">
+<div><small>Research direction</small><p>I am interested in how vision-language-action models can use memory and world models to plan over longer horizons, and how force feedback can inform whole-body control.</p>
+<details><summary>Team demonstration · Carrying a box</summary><img loading="lazy" src="https://jjystem.github.io/jiaojiaoye/assets/robots/carry_box_highlight.gif" alt="Robot carrying a box"></details>
+<p><a href="https://jjystem.github.io/jiaojiaoye/publication/cvae4hri_final/">Earlier project · Conditional VAE for human–robot interaction ↗</a></p></div></div>
+</section>
+<section id="about"><h2>Background &amp; teaching</h2>
+<p>I earned my bachelor’s degree at Zhejiang University and interned at Franka Emika, Bosch AI and Mercedes-Benz. At Oxford, I have been a teaching assistant for Artificial Intelligence and Computer Vision.</p>
+<div class="links"><a href="https://www.bilibili.com/video/BV1KZ42127GP/">Talk · Sora</a><a href="https://www.bilibili.com/video/BV1hg4y1R7i5/">Talk · Stable Diffusion</a><a href="https://zhuanlan.zhihu.com/p/659723053">Tutorial · Faster inference</a></div></section>
+<section id="contact"><h2>Collaborate</h2><p>For research collaborations or internship inquiries, please include your name, your research interests and a link to a relevant project.</p>
+<a href="mailto:jiaojiao.ye@cs.ox.ac.uk?subject=Intern%2FCollaboration%20%2B%20Name">jiaojiao.ye@cs.ox.ac.uk</a></section>
+</main><footer>Jiaojiao Ye · University of Oxford <a href="https://jjystem.github.io/jiaojiaoye/assets/imgs/wechat.jpg">WeChat</a></footer>
+</body></html>
+
